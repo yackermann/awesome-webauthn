@@ -111,7 +111,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [bulwarkid: bulwark-passkeys](https://github.com/bulwarkid/bulwark-passkey) - Bulwark passkeys is a desktop application written in Golang supporting CTAP2, similar to a platform-based authenticator.
 - [Pol Henarejos: pico-fido](https://github.com/polhenarejos/pico-fido) - This project transforms your Raspberry Pi Pico into an integrated FIDO Passkey, functioning like a standard USB Passkey for authentication
 - [Peter Sanford: TPM FIDO](https://github.com/psanford/tpm-fido) - tpm-fido is FIDO token implementation for Linux that protects the token keys by using your system's TPM.
-- [Martin Monperrus: tpm-fido2](https://github.com/monperrus/tpm-fido2) - TPM-backed FIDO2/CTAP2.1 security key for Linux with passkeys, client PIN, credential management and hmac-secret/PRF; the FIDO2 successor of tpm-fido.
+- [Martin Monperrus: tpm-fido2](https://github.com/monperrus/tpm-fido2) - TPM-backed FIDO2/CTAP2.1 security key for Linux with passkeys, client PIN, credential management and hmac-secret/PRF.
 - [Scott Leggett: PIV Agent](https://github.com/smlx/piv-agent) - An SSH and GPG agent which you can use with your PIV hardware security device (e.g. a Yubikey).
 - [Dashlane: Passkey Provider Demo for iOS](https://github.com/Dashlane/apple-credential-provider-example) - A demo passkey provider on iOS
  

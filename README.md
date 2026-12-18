@@ -77,6 +77,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [e3b0c442: warp](https://github.com/e3b0c442/warp) - A framework-independent Relying Party implemnetation for Go.
 - [fumieval: webauthn](https://github.com/fumieval/webauthn) - Fledgling Haskell implementation.
 - [lbuchs: PHP Webauthn](https://github.com/lbuchs/webauthn) - A simple PHP WebAuthn (FIDO2) server library.
+- [Spatie: laravel-passkeys](https://github.com/spatie/laravel-passkeys) - Use passkeys in your Laravel app.
 - [Robur: webauthn](https://github.com/roburio/webauthn) - An IO-agnostic WebAuthn server implementation written in OCaml.
 - [Passwordless.ID: WebAuthn lib](https://github.com/passwordless-id/webauthn) - A simple, minimal, opinionated typescript wrapper around WebAuthn. Features both client side to invoke WebAuthn and server side to verify credentials.
 - [swift-server: webauthn-swift](https://github.com/swift-server/webauthn-swift/tree/main) - A Swift library for implementing the WebAuthn specs on server.

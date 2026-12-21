@@ -96,6 +96,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [MasterKale: @simplewebauthn/browser](https://github.com/MasterKale/SimpleWebAuthn/tree/master/packages/browser) - WebAuthn, Simplified. A TypeScript-first browser library for simpler WebAuthn integration. Supports use in TypeScript and JavaScript projects. Partner library to the back end **@simplewebauthn/server** (see [Server Libs](#server-libs)). Also works with Duo's py_webauthn.
 - [Vault12: electron-webauthn-mac](https://github.com/vault12/electron-webauthn-mac) - Native WebAuthn/Passkey support for Electron on macOS using Apple's AuthenticationServices framework.
 - [Corbado: flutter-passkeys](https://github.com/corbado/flutter-passkeys/) - Flutter package to provide passkey authentication for iOS and Android apps.
+- [Ali Rezaiyan: PassKi](https://github.com/rezaiyan/PassKi) - Kotlin Multiplatform library for passkey registration and sign-in on Android, iOS and the web, using each platform's native passkey API.
 - [WIOSense: rauth-android](https://github.com/WIOsense/rauth-android) - Android library for FIDO2 roaming authenticator.
 
 ## Software Authenticators

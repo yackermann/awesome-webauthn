@@ -134,6 +134,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Martin Paljak: YAFU - Yet Another FIDO Utility](https://github.com/martinpaljak/YAFU) - Java library and CLI utility for working with CTAP devices over USBHID and NFC
 - [Skorchin.NET: FobHelm](https://github.com/Skorchin-NET/net.skorchin.ykmanager) - Open-source Android app for managing FIDO2 security keys over USB and NFC: PIN, resident passkeys (list, inspect, delete) and authenticator settings, plus an Android 14+ passkey provider backed by the key.
 - [Passkey Origin Validator](https://github.com/developmeh/passkey-origin-validator) - CLI to verify Passkey Related Origin Request .well-known/webauthn configuration, shows label counts and origin matching.
+- [PassKi Verifier](https://passki.alirezaiyan.com/verify) - A website that checks a domain's `assetlinks.json` and `apple-app-site-association` files for passkey sign-in from Android and iOS apps.
 - [WebAuthnRecorder](https://github.com/inabajunmr/WebAuthnRecorder) - Chrome extension for recording and analyzing WebAuthn API (navigator.credentials) calls.
 - [Passkey Generator](https://gen-passkey.netlify.app/) - An engineer-friendly web UI for testing passkey and recovery signature(FIDO U2F-P256) with customizable parameters and visualization tools.
 

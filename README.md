@@ -136,6 +136,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Passkey Origin Validator](https://github.com/developmeh/passkey-origin-validator) - CLI to verify Passkey Related Origin Request .well-known/webauthn configuration, shows label counts and origin matching.
 - [WebAuthnRecorder](https://github.com/inabajunmr/WebAuthnRecorder) - Chrome extension for recording and analyzing WebAuthn API (navigator.credentials) calls.
 - [Passkey Generator](https://gen-passkey.netlify.app/) - An engineer-friendly web UI for testing passkey and recovery signature(FIDO U2F-P256) with customizable parameters and visualization tools.
+- [RS-Key Emulator](https://github.com/RS-Key/rsk-emu) - A virtual USB security key for testing WebAuthn and CTAP on Linux, macOS, and Windows. Supports RP2350 emulation, ML-DSA, experimental composite signatures, and automated tests in CI.
 
 ## AI Skills
 - [Yuriy Ackermann: FIDO Specification and Certification Skill](https://github.com/yackermann/fido-specs-and-certification-skill) - You friendly skill for working with FIDO specs, and FIDO certification requirements

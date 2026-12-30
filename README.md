@@ -48,6 +48,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Authsignal: Banking use case demo](https://demo.authsignal.com) - An example of a banking use case with WebAuthn with automatic passkey upgrades feature.
 - [YubiKey WebAuthn Code Demo](https://github.com/iraycd/yubikey-webauthn-demo) - Complete WebAuthn implementation with YubiKey showing discoverable credentials, traditional authentication flows,
   and full React/Express stack with proper server-side validation [iraycd/yubikey-webauthn-demo](https://github.com/iraycd/yubikey-webauthn-demo).
+- [RS-Key WebAuthn Playground](https://demo.rskey.dev/) - Configure WebAuthn requests, inspect responses, and verify signatures locally using your own authenticator or a security key emulated in WebAssembly. [Source code](https://github.com/RS-Key/demo).
 
 ## Server Libraries
 - `FIDO CERTIFIED™` [LINE: FIDO2 Server](https://github.com/line/line-fido2-server) - FIDO2(WebAuthn) server officially certified by FIDO Alliance and Relying Party examples.
